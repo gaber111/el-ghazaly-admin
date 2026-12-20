@@ -1,0 +1,27 @@
+# secrets and local credentials
+.env
+.env.*
+.dev.vars
+.cf_token
+.cf_token_kv
+.kv_ns_id
+.push_key
+*.pem
+*.key
+
+# wrangler
+.wrangler/
+.wrangler.toml
+
+# dependencies and build output
+node_modules/
+dist/
+build/
+.output/
+
+# editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
